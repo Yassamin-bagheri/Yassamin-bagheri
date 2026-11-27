@@ -22,7 +22,7 @@ Software Engineering Student | Front-End Developer
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
 ---
