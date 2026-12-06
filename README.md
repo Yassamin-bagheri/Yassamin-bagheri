@@ -2,9 +2,6 @@
 
 ### 🎓 Software Engineering M.Sc. Student | Front-End Developer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=745CF9&center=true&vCenter=true&width=600&lines=Front-End+Developer;React+%26+JavaScript+Enthusiast;Passionate+about+Web+Development;Exploring+AI+%26+Machine+Learning](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=745CF9\&center=true\&vCenter=true\&width=600\&lines=Front-End+Developer;React+%26+JavaScript+Enthusiast;Passionate+about+Web+Development;Exploring+AI+%26+Machine+Learning)" alt="Typing SVG" />
-\</p>
 
 ---
 
